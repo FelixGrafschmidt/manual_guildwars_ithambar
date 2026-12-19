@@ -83,7 +83,7 @@ def canReachLevel(world: World, state: CollectionState, level: int) -> bool:
         thresholds = {
             6:2, 7:2, 8:2,
             9:3, 10:3, 
-            11:4, 12:6, 13:6
+            11:4, 12:6, 13:6,
             14:7,
             15:9, 16:9, 17:9,
             18:14, 19:14, 20:14,
