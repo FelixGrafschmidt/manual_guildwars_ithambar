@@ -1,0 +1,59 @@
+{
+	"Prophecies": {
+		"yaml_option": [
+			"Prophecies"
+		],
+		"hidden": true
+	},
+	"Factions": {
+		"yaml_option": [
+			"Factions"
+		],
+		"hidden": true
+	},
+	"Nightfall": {
+		"yaml_option": [
+			"Nightfall"
+		],
+		"hidden": true
+	},
+	"Eye of the North": {
+		"yaml_option": [
+			"Eye of the North"
+		],
+		"hidden": true
+	},
+	"Travel Pass": {
+		"yaml_option": [
+			"Require Travel Passes"
+		],
+		"hidden": true
+	},
+	"Prophecies Profession": {
+		"hidden": true
+	},
+	"Factions Profession": {
+		"hidden": true
+	},
+	"Nightfall Profession": {
+		"hidden": true
+	},
+	"Bonus": {
+		"hidden": true
+	},
+	"Mission": {
+		"hidden": true
+	},
+	"Story": {
+		"hidden": true
+	},
+	"Trade": {
+		"hidden": true
+	},
+	"All": {
+		"hidden": true
+	},
+	"Outpost":{
+		"hidden": true
+	}
+}
