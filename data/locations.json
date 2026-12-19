@@ -1,0 +1,4073 @@
+[
+	{
+		"name": "Victory",
+		"category": [
+			"All",
+			"Victory"
+		],
+		"requires": "{canVictory()}",
+		"victory": true
+	},
+	{
+		"name": "Complete Tutorial (Pre-Searing Ascalon)",
+		"category": [
+			"All",
+			"Prophecies",
+			"Prophecies Start",
+			"Story",
+			"Ascalon (pre-Searing)"
+		],
+		"requires": "|Prophecies - Start|"
+	},
+	{
+		"name": "Complete Tutorial (Reach Shing Jea Monastery)",
+		"category": [
+			"All",
+			"Factions",
+			"Factions Start",
+			"Story",
+			"Shing Jea Island"
+		],
+		"requires": "|Factions - Start|"
+	},
+	{
+		"name": "Complete Tutorial (Reach Chahbek)",
+		"category": [
+			"All",
+			"Nightfall",
+			"Nightfall Start",
+			"Story",
+			"Istan"
+		],
+		"requires": "|Nightfall - Start|"
+	},
+	{
+		"name": "Mission - The Great Northern Wall",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Ascalon"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:1|"
+	},
+	{
+		"name": "Bonus - The Great Northern Wall",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Bonus",
+			"Ascalon"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:1|"
+	},
+	{
+		"name": "Mission - Fort Ranik",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Ascalon"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:1|"
+	},
+	{
+		"name": "Bonus - Fort Ranik",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Bonus",
+			"Ascalon"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:1|"
+	},
+	{
+		"name": "Mission - Ruins of Surmia",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Ascalon"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:2|"
+	},
+	{
+		"name": "Bonus - Ruins of Surmia",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Bonus",
+			"Ascalon"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:2|"
+	},
+	{
+		"name": "Mission - Nolani Academy",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Ascalon"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:3|"
+	},
+	{
+		"name": "Bonus - Nolani Academy",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Bonus",
+			"Ascalon"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:3|"
+	},
+	{
+		"name": "Mission - Borlis Pass",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Northern Shiverpeaks"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:4|"
+	},
+	{
+		"name": "Bonus - Borlis Pass",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Bonus",
+			"Northern Shiverpeaks"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:4|"
+	},
+	{
+		"name": "Mission - The Frost Gate",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Northern Shiverpeaks"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:5|"
+	},
+	{
+		"name": "Bonus - The Frost Gate",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Bonus",
+			"Northern Shiverpeaks"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:5|"
+	},
+	{
+		"name": "Mission - Gates of Kryta",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Kryta"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:6|"
+	},
+	{
+		"name": "Bonus - Gates of Kryta",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Bonus",
+			"Kryta"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:6|"
+	},
+	{
+		"name": "Mission - D'Alessio Seaboard",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Kryta"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:7|"
+	},
+	{
+		"name": "Bonus - D'Alessio Seaboard",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Bonus",
+			"Kryta"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:7|"
+	},
+	{
+		"name": "Mission - Divinity Coast",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Kryta"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:8|"
+	},
+	{
+		"name": "Bonus - Divinity Coast",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Bonus",
+			"Kryta"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:8|"
+	},
+	{
+		"name": "Mission - The Wilds",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Maguuma Jungle"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:9|"
+	},
+	{
+		"name": "Bonus - The Wilds",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Bonus",
+			"Maguuma Jungle"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:9|"
+	},
+	{
+		"name": "Mission - Bloodstone Fen",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Maguuma Jungle"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:10|"
+	},
+	{
+		"name": "Bonus - Bloodstone Fen",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Bonus",
+			"Maguuma Jungle"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:10|"
+	},
+	{
+		"name": "Mission - Aurora Glade",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Maguuma Jungle"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:11|"
+	},
+	{
+		"name": "Bonus - Aurora Glade",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Bonus",
+			"Maguuma Jungle"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:11|"
+	},
+	{
+		"name": "Mission - Riverside Province",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Kryta"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:12|"
+	},
+	{
+		"name": "Bonus - Riverside Province",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Bonus",
+			"Kryta"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:12|"
+	},
+	{
+		"name": "Mission - Sanctum Cay",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Kryta"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:13|"
+	},
+	{
+		"name": "Bonus - Sanctum Cay",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Bonus",
+			"Kryta"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:13|"
+	},
+	{
+		"name": "Mission - Dunes of Despair",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Crystal Desert"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:14|"
+	},
+	{
+		"name": "Bonus - Dunes of Despair",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Bonus",
+			"Crystal Desert"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:14|"
+	},
+	{
+		"name": "Mission - Thirsty River",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Crystal Desert"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:15|"
+	},
+	{
+		"name": "Bonus - Thirsty River",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Bonus",
+			"Crystal Desert",
+			"Thirsty River Bonus"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:15|"
+	},
+	{
+		"name": "Mission - Elona Reach",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Crystal Desert"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:16|"
+	},
+	{
+		"name": "Bonus - Elona Reach",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Bonus",
+			"Crystal Desert"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:16|"
+	},
+	{
+		"name": "Mission - Augury Rock",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Crystal Desert"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:17|"
+	},
+	{
+		"name": "Bonus - Augury Rock",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Bonus",
+			"Crystal Desert"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:17|"
+	},
+	{
+		"name": "Mission - The Dragon's Lair",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Crystal Desert"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:18|"
+	},
+	{
+		"name": "Bonus - The Dragon's Lair",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Bonus",
+			"Crystal Desert"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:18|"
+	},
+	{
+		"name": "Mission - Ice Caves of Sorrow",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Southern Shiverpeaks"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:19|"
+	},
+	{
+		"name": "Bonus - Ice Caves of Sorrow",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Bonus",
+			"Southern Shiverpeaks"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:19|"
+	},
+	{
+		"name": "Mission - Iron Mines of Moladune",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Southern Shiverpeaks"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:20|"
+	},
+	{
+		"name": "Bonus - Iron Mines of Moladune",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Bonus",
+			"Southern Shiverpeaks"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:20|"
+	},
+	{
+		"name": "Mission - Thunderhead Keep",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Southern Shiverpeaks"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:21|"
+	},
+	{
+		"name": "Bonus - Thunderhead Keep",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Bonus",
+			"Southern Shiverpeaks"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:21|"
+	},
+	{
+		"name": "Mission - Ring of Fire",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Ring of Fire Islands"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:22|"
+	},
+	{
+		"name": "Bonus - Ring of Fire",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Bonus",
+			"Ring of Fire Islands"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:22|"
+	},
+	{
+		"name": "Mission - Abbaddon's Mouth",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Ring of Fire Islands"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:23|"
+	},
+	{
+		"name": "Bonus - Abbaddon's Mouth",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Bonus",
+			"Ring of Fire Islands"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:23|"
+	},
+	{
+		"name": "Mission - Hell's Precipice",
+		"category": [
+			"All",
+			"Prophecies",
+			"Story",
+			"Mission",
+			"Ring of Fire Islands"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:24|",
+		"place_item": [
+			"Prophecies Done"
+		]
+	},
+	{
+		"name": "Mission - Minister Cho's Estate",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Mission",
+			"Shing Jea Island"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)}"
+	},
+	{
+		"name": "Expert-Bonus - Minister Cho's Estate",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Bonus",
+			"Shing Jea Island"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)}"
+	},
+	{
+		"name": "Master-Bonus - Minister Cho's Estate",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Bonus",
+			"Shing Jea Island"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)}"
+	},
+	{
+		"name": "Mission - Zen Daijun",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Mission",
+			"Shing Jea Island"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:1| "
+	},
+	{
+		"name": "Expert-Bonus - Zen Daijun",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Bonus",
+			"Shing Jea Island"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:1|"
+	},
+	{
+		"name": "Master-Bonus - Zen Daijun",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Bonus",
+			"Shing Jea Island"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:1|"
+	},
+	{
+		"name": "Mission - Vizunah Square",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Mission",
+			"Kaineng City"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:2|"
+	},
+	{
+		"name": "Expert-Bonus - Vizunah Square",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Bonus",
+			"Kaineng City"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:2|"
+	},
+	{
+		"name": "Master-Bonus - Vizunah Square",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Bonus",
+			"Kaineng City"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:2|"
+	},
+	{
+		"name": "Mission - Nahpui Quarter",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Mission",
+			"Kaineng City"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:3|"
+	},
+	{
+		"name": "Expert-Bonus - Nahpui Quarter",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Bonus",
+			"Kaineng City"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:3|"
+	},
+	{
+		"name": "Master-Bonus - Nahpui Quarter",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Bonus",
+			"Kaineng City"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:3|"
+	},
+	{
+		"name": "Mission - Tahnnakai Temple",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Mission",
+			"Kaineng City"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:4|"
+	},
+	{
+		"name": "Expert-Bonus - Tahnnakai Temple",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Bonus",
+			"Kaineng City"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:4|"
+	},
+	{
+		"name": "Master-Bonus - Tahnnakai Temple",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Bonus",
+			"Kaineng City"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:4|"
+	},
+	{
+		"name": "Mission - Arborstone",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Mission",
+			"Echovald Forest"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:5|"
+	},
+	{
+		"name": "Expert-Bonus - Arborstone",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Bonus",
+			"Echovald Forest"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:5|"
+	},
+	{
+		"name": "Master-Bonus - Arborstone",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Bonus",
+			"Echovald Forest"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:5|"
+	},
+	{
+		"name": "Mission - Boreas Seabed",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Mission",
+			"The Jade Sea"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:6|"
+	},
+	{
+		"name": "Expert-Bonus - Boreas Seabed",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Bonus",
+			"The Jade Sea"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:6|"
+	},
+	{
+		"name": "Master-Bonus - Boreas Seabed",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Bonus",
+			"The Jade Sea"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:6|"
+	},
+	{
+		"name": "Mission - Sunjiang District",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Mission",
+			"Kaineng City"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:7|"
+	},
+	{
+		"name": "Expert-Bonus - Sunjiang District",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Bonus",
+			"Kaineng City"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:7|"
+	},
+	{
+		"name": "Master-Bonus - Sunjiang District",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Bonus",
+			"Kaineng City"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:7|"
+	},
+	{
+		"name": "Mission - The Eternal Grove",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Mission",
+			"Echovald Forest"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:8|"
+	},
+	{
+		"name": "Expert-Bonus - The Eternal Grove",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Bonus",
+			"Echovald Forest"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:8|"
+	},
+	{
+		"name": "Master-Bonus - The Eternal Grove",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Bonus",
+			"Echovald Forest"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:8|"
+	},
+	{
+		"name": "Mission - Unwaking Waters",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Mission",
+			"Echovald Forest"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:9|"
+	},
+	{
+		"name": "Expert-Bonus - Unwaking Waters",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Bonus",
+			"Echovald Forest",
+			"The Jade Sea"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:9|"
+	},
+	{
+		"name": "Master-Bonus - Unwaking Waters",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Bonus",
+			"Echovald Forest",
+			"The Jade Sea"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:9|"
+	},
+	{
+		"name": "Mission - Gyala Hatchery",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Mission",
+			"The Jade Sea"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:8|"
+	},
+	{
+		"name": "Expert-Bonus - Gyala Hatchery",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Bonus",
+			"The Jade Sea"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:8|"
+	},
+	{
+		"name": "Master-Bonus - Gyala Hatchery",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Bonus",
+			"The Jade Sea"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:8|"
+	},
+	{
+		"name": "Mission - Raisu Palace",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Mission",
+			"Kaineng City"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:10|"
+	},
+	{
+		"name": "Expert-Bonus - Raisu Palace",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Bonus",
+			"Kaineng City",
+			"The Jade Sea"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:10|"
+	},
+	{
+		"name": "Master-Bonus - Raisu Palace",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Bonus",
+			"Kaineng City",
+			"The Jade Sea"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:10|"
+	},
+	{
+		"name": "Mission - Imperial Sanctum",
+		"category": [
+			"All",
+			"Factions",
+			"Story",
+			"Mission",
+			"Kaineng City"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:11|",
+		"place_item": [
+			"Factions Done"
+		]
+	},
+	{
+		"name": "Mission - Chahbek Village",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Mission",
+			"Istan"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)}"
+	},
+	{
+		"name": "Expert-Bonus - Chahbek Village",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Istan"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)}"
+	},
+	{
+		"name": "Master-Bonus - Chahbek Village",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Istan"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)}"
+	},
+	{
+		"name": "Mission - Jokanur Diggings",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Mission",
+			"Istan"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:1|"
+	},
+	{
+		"name": "Expert-Bonus - Jokanur Diggings",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Istan"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:1|"
+	},
+	{
+		"name": "Master-Bonus - Jokanur Diggings",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Istan"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:1|"
+	},
+	{
+		"name": "Mission - Blacktide Den",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Mission",
+			"Istan"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:2|"
+	},
+	{
+		"name": "Expert-Bonus - Blacktide Den",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Istan"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:2|"
+	},
+	{
+		"name": "Master-Bonus - Blacktide Den",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Istan"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:2|"
+	},
+	{
+		"name": "Mission - Consulate Docks",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Mission",
+			"Kourna"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:3|"
+	},
+	{
+		"name": "Expert-Bonus - Consulate Docks",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Kourna"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:3|"
+	},
+	{
+		"name": "Master-Bonus - Consulate Docks",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Kourna"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:3|"
+	},
+	{
+		"name": "Mission - Venta Cemetery",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Mission",
+			"Kourna"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:4|"
+	},
+	{
+		"name": "Expert-Bonus - Venta Cemetery",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Kourna"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:4|"
+	},
+	{
+		"name": "Master-Bonus - Venta Cemetery",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Kourna"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:4|"
+	},
+	{
+		"name": "Mission - Kodonur Crossroads",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Mission",
+			"Kourna"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:5|"
+	},
+	{
+		"name": "Expert-Bonus - Kodonur Crossroads",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Kourna"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:5|"
+	},
+	{
+		"name": "Master-Bonus - Kodonur Crossroads",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Kourna"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:5|"
+	},
+	{
+		"name": "Mission - Pogahn Passage or Rilohn Refuge",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Mission",
+			"Kourna"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:6|"
+	},
+	{
+		"name": "Expert-Bonus - Pogahn Passage or Rilohn Refuge",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Kourna"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:6|"
+	},
+	{
+		"name": "Master-Bonus - Pogahn Passage or Rilohn Refuge",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Kourna"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:6|"
+	},
+	{
+		"name": "Mission - Moddok Crevice",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Mission",
+			"Kourna"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:7|"
+	},
+	{
+		"name": "Expert-Bonus - Moddok Crevice",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Kourna"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:7|"
+	},
+	{
+		"name": "Master-Bonus - Moddok Crevice",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Kourna"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:7|"
+	},
+	{
+		"name": "Mission - Tihark Orchard",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Mission",
+			"Vabbi"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:8|"
+	},
+	{
+		"name": "Expert-Bonus - Tihark Orchard",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Vabbi"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:8|"
+	},
+	{
+		"name": "Master-Bonus - Tihark Orchard",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Vabbi"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:8|"
+	},
+	{
+		"name": "Mission - Dasha Vestibule or Dzagonur Bastion",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Mission",
+			"Vabbi"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:9|"
+	},
+	{
+		"name": "Expert-Bonus - Dasha Vestibule or Dzagonur Bastion",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Vabbi"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:9|"
+	},
+	{
+		"name": "Master-Bonus - Dasha Vestibule or Dzagonur Bastion",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Vabbi"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:9|"
+	},
+	{
+		"name": "Mission - Grand Court of Sebelkeh",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Mission",
+			"Vabbi"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:10|"
+	},
+	{
+		"name": "Expert-Bonus - Grand Court of Sebelkeh",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Vabbi"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:10|"
+	},
+	{
+		"name": "Master-Bonus - Grand Court of Sebelkeh",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Vabbi"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:10|"
+	},
+	{
+		"name": "Mission - Jennur's Horde or Nundu Bay",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Mission",
+			"Vabbi"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:11|"
+	},
+	{
+		"name": "Expert-Bonus - Jennur's Horde or Nundu Bay",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Vabbi"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:11|"
+	},
+	{
+		"name": "Master-Bonus - Jennur's Horde or Nundu Bay",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Vabbi"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:11|"
+	},
+	{
+		"name": "Mission - Gate of Desolation",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Mission",
+			"The Desolation"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:12|"
+	},
+	{
+		"name": "Expert-Bonus - Gate of Desolation",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"The Desolation"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:12|"
+	},
+	{
+		"name": "Master-Bonus - Gate of Desolation",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"The Desolation"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:12|"
+	},
+	{
+		"name": "Mission - Ruins of Morah",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Mission",
+			"The Desolation"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:13|"
+	},
+	{
+		"name": "Expert-Bonus - Ruins of Morah",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"The Desolation"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:13|"
+	},
+	{
+		"name": "Master-Bonus - Ruins of Morah",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"The Desolation"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:13|"
+	},
+	{
+		"name": "Mission - Gate of Pain",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Mission",
+			"Realm of Torment"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:14|"
+	},
+	{
+		"name": "Expert-Bonus - Gate of Pain",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Realm of Torment"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:14|"
+	},
+	{
+		"name": "Master-Bonus - Gate of Pain",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Realm of Torment"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:14|"
+	},
+	{
+		"name": "Mission - Gate of Madness",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Mission",
+			"Realm of Torment"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:15|"
+	},
+	{
+		"name": "Expert-Bonus - Gate of Madness",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Realm of Torment"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:15|"
+	},
+	{
+		"name": "Master-Bonus - Gate of Madness",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Bonus",
+			"Realm of Torment"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:15|"
+	},
+	{
+		"name": "Mission - Abaddon's Gate",
+		"category": [
+			"All",
+			"Nightfall",
+			"Story",
+			"Mission",
+			"Realm of Torment"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:16|",
+		"place_item": [
+			"Nightfall Done"
+		]
+	},
+	{
+		"name": "Mission - The Beginning of the End",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Far Shiverpeaks",
+			"Story",
+			"Mission"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)}"
+	},
+	{
+		"name": "Mission - Finding Gadd",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Story",
+			"Mission",
+			"Asura"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:1|"
+	},
+	{
+		"name": "Mission - Lab Space",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Story",
+			"Mission",
+			"Asura"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:1|"
+	},
+	{
+		"name": "Mission - Finding the Bloodstone",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Story",
+			"Mission",
+			"Asura"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:2|"
+	},
+	{
+		"name": "Mission - The Elusive Golemancer",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Story",
+			"Mission",
+			"Asura"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:2|"
+	},
+	{
+		"name": "Mission - A Little Help",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Story",
+			"Mission",
+			"Asura"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:3|"
+	},
+	{
+		"name": "Mission - Genius Operated Living Enchanted Manifestation",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Story",
+			"Mission",
+			"Asura"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:4|"
+	},
+	{
+		"name": "Mission - The Knowledgeable Asura",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Story",
+			"Mission",
+			"Asura"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:5|"
+	},
+	{
+		"name": "Mission - Search for the Ebon Vanguard",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Story",
+			"Mission",
+			"Vanguard"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:1|"
+	},
+	{
+		"name": "Mission - Against the Charr",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Story",
+			"Mission",
+			"Vanguard"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:2|"
+	},
+	{
+		"name": "Mission - The Dawn of Rebellion",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Story",
+			"Mission",
+			"Vanguard"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:3|"
+	},
+	{
+		"name": "Mission - Warband of Brothers",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Story",
+			"Mission",
+			"Vanguard"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:4|"
+	},
+	{
+		"name": "Mission - What Must Be Done",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Story",
+			"Mission",
+			"Vanguard"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:5|"
+	},
+	{
+		"name": "Mission - Assault on the Stronghold",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Story",
+			"Mission",
+			"Vanguard"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:6|"
+	},
+	{
+		"name": "Mission - The Missing Vanguard",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Story",
+			"Mission",
+			"Vanguard"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:7|"
+	},
+	{
+		"name": "Mission - Tracking the Nornbear",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Story",
+			"Mission",
+			"Norn"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:1|"
+	},
+	{
+		"name": "Mission - Curse of the Nornbear",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Story",
+			"Mission",
+			"Norn"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:2|"
+	},
+	{
+		"name": "Mission - Flames of the Bear Spirit",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Story",
+			"Mission",
+			"Norn"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:3|"
+	},
+	{
+		"name": "Mission - Vision of the Raven Spirit",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Story",
+			"Mission",
+			"Norn"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:3|"
+	},
+	{
+		"name": "Mission - Blood Washes Blood",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Story",
+			"Mission",
+			"Norn"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:4|"
+	},
+	{
+		"name": "Mission - A Gate Too Far",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Story",
+			"Mission",
+			"Norn"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:4|"
+	},
+	{
+		"name": "Mission - Northern Allies",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Story",
+			"Mission",
+			"Norn"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:5|"
+	},
+	{
+		"name": "Mission - Heart of the Shiverpeaks",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Far Shiverpeaks",
+			"Story",
+			"Mission"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:8|"
+	},
+	{
+		"name": "Mission - Destruction's Depths",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Far Shiverpeaks",
+			"Story",
+			"Mission"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:9|"
+	},
+	{
+		"name": "Mission - A Time for Heroes",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Far Shiverpeaks",
+			"Story",
+			"Mission"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:10|"
+	},
+	{
+		"name": "Mission - Against the Destroyers",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Far Shiverpeaks",
+			"Story",
+			"Mission"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:11|",
+		"place_item": [
+			"Eye of the North Done"
+		]
+	},
+	{
+		"name": "Acquire (60/70/80) head armor in Tyria",
+		"category": [
+			"All",
+			"Prophecies",
+			"Trade",
+			"Armor - Prophecies",
+			"Southern Shiverpeaks"
+		],
+		"requires": "{isCampaignEnabled(Prophecies)} and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:19| and |Prophecies - Start|"
+	},
+	{
+		"name": "Acquire (60/70/80) chest armor in Tyria",
+		"category": [
+			"All",
+			"Prophecies",
+			"Trade",
+			"Armor - Prophecies",
+			"Southern Shiverpeaks"
+		],
+		"requires": "{isCampaignEnabled(Prophecies)} and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:19| and |Prophecies - Start|"
+	},
+	{
+		"name": "Acquire (60/70/80) hand armor in Tyria",
+		"category": [
+			"All",
+			"Prophecies",
+			"Trade",
+			"Armor - Prophecies",
+			"Southern Shiverpeaks"
+		],
+		"requires": "{isCampaignEnabled(Prophecies)} and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:19| and |Prophecies - Start|"
+	},
+	{
+		"name": "Acquire (60/70/80) leg armor in Tyria",
+		"category": [
+			"All",
+			"Prophecies",
+			"Trade",
+			"Armor - Prophecies",
+			"Southern Shiverpeaks"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:19| and |Prophecies - Start|"
+	},
+	{
+		"name": "Acquire (60/70/80) footwear in Tyria",
+		"category": [
+			"All",
+			"Prophecies",
+			"Trade",
+			"Armor - Prophecies",
+			"Southern Shiverpeaks"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:19| and |Prophecies - Start|"
+	},
+	{
+		"name": "Acquire (60/70/80) head armor in Elona",
+		"category": [
+			"All",
+			"Nightfall",
+			"Trade",
+			"Armor - Nightfall",
+			"Istan"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:3| and |Nightfall - Start|"
+	},
+	{
+		"name": "Acquire (60/70/80) chest armor in Elona",
+		"category": [
+			"All",
+			"Nightfall",
+			"Trade",
+			"Armor - Nightfall",
+			"Istan"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:3| and |Nightfall - Start|"
+	},
+	{
+		"name": "Acquire (60/70/80) hand armor in Elona",
+		"category": [
+			"All",
+			"Nightfall",
+			"Trade",
+			"Armor - Nightfall",
+			"Istan"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:3| and |Nightfall - Start|"
+	},
+	{
+		"name": "Acquire (60/70/80) leg armor in Elona",
+		"category": [
+			"All",
+			"Nightfall",
+			"Trade",
+			"Armor - Nightfall",
+			"Istan"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:3| and |Nightfall - Start|"
+	},
+	{
+		"name": "Acquire (60/70/80) footwear in Elona",
+		"category": [
+			"All",
+			"Nightfall",
+			"Trade",
+			"Armor - Nightfall",
+			"Istan"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:3| and |Nightfall - Start|"
+	},
+	{
+		"name": "Acquire (60/70/80) head armor in Cantha",
+		"category": [
+			"All",
+			"Factions",
+			"Trade",
+			"Armor - Factions",
+			"Kaineng City"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:3| and |Factions - Start|"
+	},
+	{
+		"name": "Acquire (60/70/80) chest armor in Cantha",
+		"category": [
+			"All",
+			"Factions",
+			"Trade",
+			"Armor - Factions",
+			"Kaineng City"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:3| and |Factions - Start|"
+	},
+	{
+		"name": "Acquire (60/70/80) hand armor in Cantha",
+		"category": [
+			"All",
+			"Factions",
+			"Trade",
+			"Armor - Factions",
+			"Kaineng City"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:3| and |Factions - Start|"
+	},
+	{
+		"name": "Acquire (60/70/80) leg armor in Cantha",
+		"category": [
+			"All",
+			"Factions",
+			"Trade",
+			"Armor - Factions",
+			"Kaineng City"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:3| and |Factions - Start|"
+	},
+	{
+		"name": "Acquire (60/70/80) footwear in Cantha",
+		"category": [
+			"All",
+			"Factions",
+			"Trade",
+			"Armor - Factions",
+			"Kaineng City"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:3| and |Factions - Start|"
+	},
+	{
+		"name": "Reach 100 points in Dragon's Throat",
+		"category": [
+			"All",
+			"Factions",
+			"Challenge Mission",
+			"Kaineng City"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:3|"
+	},
+	{
+		"name": "Reach 100 points in Altrumm Ruins",
+		"category": [
+			"All",
+			"Factions",
+			"Challenge Mission",
+			"Echovald Forest"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:6|"
+	},
+	{
+		"name": "Reach 100 points in Amatz Basin",
+		"category": [
+			"All",
+			"Factions",
+			"Challenge Mission",
+			"Echovald Forest"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:9|"
+	},
+	{
+		"name": "Reach 100 points in Zos Shivros Channel",
+		"category": [
+			"All",
+			"Factions",
+			"Challenge Mission",
+			"The Jade Sea"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:7|"
+	},
+	{
+		"name": "Reach 100 points in The Aurios Mines",
+		"category": [
+			"All",
+			"Factions",
+			"Challenge Mission",
+			"The Jade Sea"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:9|"
+	},
+	{
+		"name": "Reach 100 points in Dajkah Inlet",
+		"category": [
+			"All",
+			"Nightfall",
+			"Challenge Mission",
+			"Kourna"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:4|"
+	},
+	{
+		"name": "Reach 100 points in Remains of Sahlahja",
+		"category": [
+			"All",
+			"Nightfall",
+			"Challenge Mission",
+			"The Desolation"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:13|"
+	},
+	{
+		"name": "Reach 100 points in The Shadow Nexus",
+		"category": [
+			"All",
+			"Nightfall",
+			"Challenge Mission",
+			"Realm of Torment"
+		],
+		"requires": "{isCampaignEnabled(Nightfall)} and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:14|"
+	},
+	{
+		"name": "Reach 100 points in Glint's Challenge",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Challenge Mission",
+			"Far Shiverpeaks"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessCampaign(Eye_of_the_North)} and |Progressive Eye of the North Story:10|"
+	},
+	{
+		"name": "Reach Lvl 2",
+		"category": [
+			"All",
+			"Levels"
+		]
+	},
+	{
+		"name": "Reach Lvl 3",
+		"category": [
+			"All",
+			"Levels"
+		]
+	},
+	{
+		"name": "Reach Lvl 4",
+		"category": [
+			"All",
+			"Levels"
+		]
+	},
+	{
+		"name": "Reach Lvl 5",
+		"category": [
+			"All",
+			"Levels"
+		]
+	},
+	{
+		"name": "Reach Lvl 6",
+		"category": [
+			"All",
+			"Levels"
+		],
+		"requires": "{canReachLevel(6)}"
+	},
+	{
+		"name": "Reach Lvl 7",
+		"category": [
+			"All",
+			"Levels"
+		],
+		"requires": "{canReachLevel(7)}"
+	},
+	{
+		"name": "Reach Lvl 8",
+		"category": [
+			"All",
+			"Levels"
+		],
+		"requires": "{canReachLevel(8)}"
+	},
+	{
+		"name": "Reach Lvl 9",
+		"category": [
+			"All",
+			"Levels"
+		],
+		"requires": "{canReachLevel(9)}"
+	},
+	{
+		"name": "Reach Lvl 10",
+		"category": [
+			"All",
+			"Levels"
+		],
+		"requires": "{canReachLevel(10)}"
+	},
+	{
+		"name": "Reach Lvl 11",
+		"category": [
+			"All",
+			"Levels"
+		],
+		"requires": "{canReachLevel(11)}"
+	},
+	{
+		"name": "Reach Lvl 12",
+		"category": [
+			"All",
+			"Levels"
+		],
+		"requires": "{canReachLevel(12)}"
+	},
+	{
+		"name": "Reach Lvl 13",
+		"category": [
+			"All",
+			"Levels"
+		],
+		"requires": "{canReachLevel(13)}"
+	},
+	{
+		"name": "Reach Lvl 14",
+		"category": [
+			"All",
+			"Levels"
+		],
+		"requires": "{canReachLevel(14)}"
+	},
+	{
+		"name": "Reach Lvl 15",
+		"category": [
+			"All",
+			"Levels"
+		],
+		"requires": "{canReachLevel(15)}"
+	},
+	{
+		"name": "Reach Lvl 16",
+		"category": [
+			"All",
+			"Levels"
+		],
+		"requires": "{canReachLevel(16)}"
+	},
+	{
+		"name": "Reach Lvl 17",
+		"category": [
+			"All",
+			"Levels"
+		],
+		"requires": "{canReachLevel(17)}"
+	},
+	{
+		"name": "Reach Lvl 18",
+		"category": [
+			"All",
+			"Levels"
+		],
+		"requires": "{canReachLevel(18)}"
+	},
+	{
+		"name": "Reach Lvl 19",
+		"category": [
+			"All",
+			"Levels"
+		],
+		"requires": "{canReachLevel(19)}"
+	},
+	{
+		"name": "Reach Lvl 20",
+		"category": [
+			"All",
+			"Levels"
+		],
+		"requires": "{canReachLevel(20)}"
+	},
+	{
+		"name": "Reach Ashford Abbey (Pre-Searing)",
+		"category": [
+			"All",
+			"Prophecies",
+			"Ascalon (pre-Searing)",
+			"Outpost",
+			"Prophecies Pre-Searing Outposts"
+		],
+		"requires": "|Prophecies - Start|"
+	},
+	{
+		"name": "Reach Foible's Fair (Pre-Searing)",
+		"category": [
+			"All",
+			"Prophecies",
+			"Ascalon (pre-Searing)",
+			"Outpost",
+			"Prophecies Pre-Searing Outposts"
+		],
+		"requires": "|Prophecies - Start|"
+	},
+	{
+		"name": "Reach Fort Ranik (Pre-Searing)",
+		"category": [
+			"All",
+			"Prophecies",
+			"Ascalon (pre-Searing)",
+			"Outpost",
+			"Prophecies Pre-Searing Outposts"
+		],
+		"requires": "|Prophecies - Start|"
+	},
+	{
+		"name": "Reach The Barradin Estate (Pre-Searing)",
+		"category": [
+			"All",
+			"Prophecies",
+			"Ascalon (pre-Searing)",
+			"Outpost",
+			"Prophecies Pre-Searing Outposts"
+		],
+		"requires": "|Prophecies - Start|"
+	},
+	{
+		"name": "Reach Ascalon City",
+		"category": [
+			"All",
+			"Prophecies",
+			"Ascalon",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:1|"
+	},
+	{
+		"name": "Reach Frontier Gate",
+		"category": [
+			"All",
+			"Prophecies",
+			"Ascalon",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:2|"
+	},
+	{
+		"name": "Reach Grendich Courthouse",
+		"category": [
+			"All",
+			"Prophecies",
+			"Ascalon",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:3|"
+	},
+	{
+		"name": "Reach Piken Square",
+		"category": [
+			"All",
+			"Prophecies",
+			"Ascalon",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:1|"
+	}
+	,
+	{
+		"name": "Reach Sardelac Sanitarium",
+		"category": [
+			"All",
+			"Prophecies",
+			"Ascalon",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:1|"
+	},
+	{
+		"name": "Reach Serenity Temple",
+		"category": [
+			"All",
+			"Prophecies",
+			"Ascalon",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:2|"
+	},
+	{
+		"name": "Reach The Great Northern Wall",
+		"category": [
+			"All",
+			"Prophecies",
+			"Ascalon",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:1|"
+	},
+	{
+		"name": "Reach Fort Ranik",
+		"category": [
+			"All",
+			"Prophecies",
+			"Ascalon",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:1|"
+	},
+	{
+		"name": "Reach Ruins of Surmia",
+		"category": [
+			"All",
+			"Prophecies",
+			"Ascalon",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:2|"
+	},
+	{
+		"name": "Reach Nolani Academy",
+		"category": [
+			"All",
+			"Prophecies",
+			"Ascalon",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:3|"
+	},
+	{
+		"name": "Reach Yak's Bend",
+		"category": [
+			"All",
+			"Prophecies",
+			"Northern Shiverpeaks",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:4|"
+	},
+	{
+		"name": "Reach Borlis Pass",
+		"category": [
+			"All",
+			"Prophecies",
+			"Northern Shiverpeaks",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:4|"
+	},
+	{
+		"name": "Reach The Frost Gate",
+		"category": [
+			"All",
+			"Prophecies",
+			"Northern Shiverpeaks",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:5|"
+	},
+	{
+		"name": "Reach Ice Tooth Cave",
+		"category": [
+			"All",
+			"Prophecies",
+			"Northern Shiverpeaks",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:6|"
+	},
+	{
+		"name": "Reach Beacon's Perch",
+		"category": [
+			"All",
+			"Prophecies",
+			"Northern Shiverpeaks",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:6|"
+	},
+	{
+		"name": "Reach Gates of Kryta",
+		"category": [
+			"All",
+			"Prophecies",
+			"Kryta",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:6|"
+	},
+	{
+		"name": "Reach Lion's Arch",
+		"category": [
+			"All",
+			"Prophecies",
+			"Kryta",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:6|"
+	},
+	{
+		"name": "Reach D'Alessio Seaboard",
+		"category": [
+			"All",
+			"Prophecies",
+			"Kryta",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:7|"
+	},
+	{
+		"name": "Reach Divinity Coast",
+		"category": [
+			"All",
+			"Prophecies",
+			"Kryta",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:8|"
+	},
+	{
+		"name": "Reach Bergen Hot Springs",
+		"category": [
+			"All",
+			"Prophecies",
+			"Kryta",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:8|"
+	},
+	{
+		"name": "Reach Beetletun",
+		"category": [
+			"All",
+			"Prophecies",
+			"Kryta",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:8|"
+	},
+	{
+		"name": "Reach Temple of the Ages",
+		"category": [
+			"All",
+			"Prophecies",
+			"Kryta",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:8|"
+	},
+	{
+		"name": "Reach Druid's Overlook",
+		"category": [
+			"All",
+			"Prophecies",
+			"Maguuma Jungle",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:9|"
+	},
+	{
+		"name": "Reach The Wilds",
+		"category": [
+			"All",
+			"Prophecies",
+			"Kryta",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:9|"
+	},
+	{
+		"name": "Reach Bloodstone Fen",
+		"category": [
+			"All",
+			"Prophecies",
+			"Maguuma Jungle",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:10|"
+	},
+	{
+		"name": "Reach Quarrel Falls",
+		"category": [
+			"All",
+			"Prophecies",
+			"Maguuma Jungle",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:11|"
+	},
+	{
+		"name": "Reach Aurora Glade",
+		"category": [
+			"All",
+			"Prophecies",
+			"Maguuma Jungle",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:11|"
+	},
+	{
+		"name": "Reach Henge of Denravi",
+		"category": [
+			"All",
+			"Prophecies",
+			"Maguuma Jungle",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:12|"
+	},
+	{
+		"name": "Reach Ventari's Refuge",
+		"category": [
+			"All",
+			"Prophecies",
+			"Maguuma Jungle",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:12|"
+	},
+	{
+		"name": "Reach Maguuma Stade",
+		"category": [
+			"All",
+			"Prophecies",
+			"Maguuma Jungle",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:12|"
+	},
+	{
+		"name": "Reach Riverside Province",
+		"category": [
+			"All",
+			"Prophecies",
+			"Kryta",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:12|"
+	},
+	{
+		"name": "Reach Sanctum Cay",
+		"category": [
+			"All",
+			"Prophecies",
+			"Kryta",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:13|"
+	},
+	{
+		"name": "Reach Fisherman's Haven",
+		"category": [
+			"All",
+			"Prophecies",
+			"Kryta",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:13|"
+	},
+	{
+		"name": "Reach Amnoon Oasis",
+		"category": [
+			"All",
+			"Prophecies",
+			"Crystal Desert",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:14|"
+	},
+	{
+		"name": "Reach Heroes' Audience",
+		"category": [
+			"All",
+			"Prophecies",
+			"Crystal Desert",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:14|"
+	},
+	{
+		"name": "Reach Destiny's Gorge",
+		"category": [
+			"All",
+			"Prophecies",
+			"Crystal Desert",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:14|"
+	},
+	{
+		"name": "Reach Seeker's Passage",
+		"category": [
+			"All",
+			"Prophecies",
+			"Crystal Desert",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:14|"
+	},
+	{
+		"name": "Reach Dunes of Despair",
+		"category": [
+			"All",
+			"Prophecies",
+			"Crystal Desert",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:14|"
+	},
+	{
+		"name": "Reach Thirsty River",
+		"category": [
+			"All",
+			"Prophecies",
+			"Crystal Desert",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:14|"
+	},
+	{
+		"name": "Reach Elona Reach",
+		"category": [
+			"All",
+			"Prophecies",
+			"Crystal Desert",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:14|"
+	},
+	{
+		"name": "Reach Augury Rock",
+		"category": [
+			"All",
+			"Prophecies",
+			"Crystal Desert",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:14|"
+	},
+	{
+		"name": "Reach The Dragon's Lair",
+		"category": [
+			"All",
+			"Prophecies",
+			"Crystal Desert",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:18|"
+	},
+	{
+		"name": "Reach Tomb of Primeval Kings",
+		"category": [
+			"All",
+			"Prophecies",
+			"Crystal Desert",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:18|"
+	},
+	{
+		"name": "Reach Droknar's Forge",
+		"category": [
+			"All",
+			"Prophecies",
+			"Southern Shiverpeaks",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:19|"
+	},
+	{
+		"name": "Reach Ice Caves of Sorrow",
+		"category": [
+			"All",
+			"Prophecies",
+			"Southern Shiverpeaks",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:19|"
+	},
+	{
+		"name": "Reach Camp Rankor",
+		"category": [
+			"All",
+			"Prophecies",
+			"Southern Shiverpeaks",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:19|"
+	},
+	{
+		"name": "Reach Deldrimor War Camp",
+		"category": [
+			"All",
+			"Prophecies",
+			"Southern Shiverpeaks",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:19|"
+	},
+	{
+		"name": "Reach Iron Mines of Moladune",
+		"category": [
+			"All",
+			"Prophecies",
+			"Southern Shiverpeaks",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:20|"
+	},
+	{
+		"name": "Reach Copperhammer Mines",
+		"category": [
+			"All",
+			"Prophecies",
+			"Southern Shiverpeaks",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:20|"
+	},
+	{
+		"name": "Reach The Granite Citadel",
+		"category": [
+			"All",
+			"Prophecies",
+			"Southern Shiverpeaks",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:20|"
+	},
+	{
+		"name": "Reach Thunderhead Keep",
+		"category": [
+			"All",
+			"Prophecies",
+			"Southern Shiverpeaks",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:21|"
+	},
+	{
+		"name": "Reach Marhan's Grotto",
+		"category": [
+			"All",
+			"Prophecies",
+			"Southern Shiverpeaks",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:21|"
+	},
+	{
+		"name": "Reach Ember Light Camp",
+		"category": [
+			"All",
+			"Prophecies",
+			"Ring of Fire Islands",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:22|"
+	},
+	{
+		"name": "Reach Ring of Fire",
+		"category": [
+			"All",
+			"Prophecies",
+			"Ring of Fire Islands",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:22|"
+	},
+	{
+		"name": "Reach Abaddon's Mouth",
+		"category": [
+			"All",
+			"Prophecies",
+			"Ring of Fire Islands",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:23|"
+	},
+	{
+		"name": "Reach Hell's Precipice",
+		"category": [
+			"All",
+			"Prophecies",
+			"Ring of Fire Islands",
+			"Outpost",
+			"Prophecies Outposts"
+		],
+		"requires": "({isCampaignEnabled(Prophecies)}) and {canAccessCampaign(Prophecies)} and |Progressive Prophecies Story:24|"
+	},
+	{
+		"name": "Reach Shing Jea Monastary",
+		"category": [
+			"All",
+			"Factions",
+			"Shing Jea Island",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)}"
+	},
+	{
+		"name": "Reach Tsumei Village",
+		"category": [
+			"All",
+			"Factions",
+			"Shing Jea Island",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)}"
+	},
+	{
+		"name": "Reach Minister Cho's Estate",
+		"category": [
+			"All",
+			"Factions",
+			"Shing Jea Island",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)}"
+	},
+	{
+		"name": "Reach Ran Musu Gardens",
+		"category": [
+			"All",
+			"Factions",
+			"Shing Jea Island",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:1|"
+	},
+	{
+		"name": "Reach Seitung Harbor",
+		"category": [
+			"All",
+			"Factions",
+			"Shing Jea Island",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:1|"
+	},
+	{
+		"name": "Reach Zen Daijun",
+		"category": [
+			"All",
+			"Factions",
+			"Shing Jea Island",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:1|"
+	},
+	{
+		"name": "Reach The Marketplace",
+		"category": [
+			"All",
+			"Factions",
+			"Kaineng City",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:2|"
+	},
+	{
+		"name": "Reach Kaineng Center",
+		"category": [
+			"All",
+			"Factions",
+			"Kaineng City",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:2|"
+	},
+	{
+		"name": "Reach Vizunah Square",
+		"category": [
+			"All",
+			"Factions",
+			"Kaineng City",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:2|"
+	},
+	{
+		"name": "Reach Dragon's Throat",
+		"category": [
+			"All",
+			"Factions",
+			"Kaineng City",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:3|"
+	},
+	{
+		"name": "Reach Nahpui Quarter",
+		"category": [
+			"All",
+			"Factions",
+			"Kaineng City",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:3|"
+	},
+	{
+		"name": "Reach Senji's Corner",
+		"category": [
+			"All",
+			"Factions",
+			"Kaineng City",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:4|"
+	},
+	{
+		"name": "Reach Tahnnakai's Temple",
+		"category": [
+			"All",
+			"Factions",
+			"Kaineng City",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:4|"
+	},
+	{
+		"name": "Reach Zin Ku Corridor",
+		"category": [
+			"All",
+			"Factions",
+			"Kaineng City",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:5|"
+	},
+	{
+		"name": "Reach Maatu Keep",
+		"category": [
+			"All",
+			"Factions",
+			"Kaineng City",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:5|"
+	},
+	{
+		"name": "Reach Tanglewood Copse",
+		"category": [
+			"All",
+			"Factions",
+			"Echovald Forest",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:5|"
+	},
+	{
+		"name": "Reach Arborstone",
+		"category": [
+			"All",
+			"Factions",
+			"Echovald Forest",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:5|"
+	},
+	{
+		"name": "Reach Altrumm Ruins",
+		"category": [
+			"All",
+			"Factions",
+			"Echovald Forest",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:6|"
+	},
+	{
+		"name": "Reach Boreas Seabed",
+		"category": [
+			"All",
+			"Factions",
+			"The Jade Sea",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:6|"
+	},
+	{
+		"name": "Reach Zos Shivros Channel",
+		"category": [
+			"All",
+			"Factions",
+			"The Jade Sea",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:7|"
+	},
+	{
+		"name": "Reach Sunjiang District",
+		"category": [
+			"All",
+			"Factions",
+			"Kaineng City",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:7|"
+	},
+	{
+		"name": "Reach House Zu Heltzer",
+		"category": [
+			"All",
+			"Factions",
+			"Echovald Forest",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:8|"
+	},
+	{
+		"name": "Reach Saint Anjeka's Shrine",
+		"category": [
+			"All",
+			"Factions",
+			"Echovald Forest",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:8|"
+	},
+	{
+		"name": "Reach Aspenwood Gate (Kurzick)",
+		"category": [
+			"All",
+			"Factions",
+			"Echovald Forest",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:8|"
+	},
+	{
+		"name": "Reach Fort Aspenwood (Kurzick)",
+		"category": [
+			"All",
+			"Factions",
+			"Echovald Forest",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:8|"
+	},
+	{
+		"name": "Reach Lutgardis Conservatory",
+		"category": [
+			"All",
+			"Factions",
+			"Echovald Forest",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:8|"
+	},
+	{
+		"name": "Reach Braur Academy",
+		"category": [
+			"All",
+			"Factions",
+			"Echovald Forest",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:8|"
+	},
+	{
+		"name": "Reach Jade Flats (Kurzick)",
+		"category": [
+			"All",
+			"Factions",
+			"Echovald Forest",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:8|"
+	},
+	{
+		"name": "Reach The Jade Quarry (Kurzick)",
+		"category": [
+			"All",
+			"Factions",
+			"Echovald Forest",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:8|"
+	},
+	{
+		"name": "Reach The Eternal Grove",
+		"category": [
+			"All",
+			"Factions",
+			"Echovald Forest",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:8|"
+	},
+	{
+		"name": "Reach Cavalon",
+		"category": [
+			"All",
+			"Factions",
+			"The Jade Sea",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:8|"
+	},
+	{
+		"name": "Reach Aspenwood Gate (Luxon)",
+		"category": [
+			"All",
+			"Factions",
+			"The Jade Sea",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:8|"
+	},
+	{
+		"name": "Reach Fort Aspenwood (Luxon)",
+		"category": [
+			"All",
+			"Factions",
+			"The Jade Sea",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:8|"
+	},
+	{
+		"name": "Reach Breaker Hollow",
+		"category": [
+			"All",
+			"Factions",
+			"The Jade Sea",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:8|"
+	},
+	{
+		"name": "Reach Jade Flats (Luxon)",
+		"category": [
+			"All",
+			"Factions",
+			"The Jade Sea",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:8|"
+	},
+	{
+		"name": "Reach The Jade Quarry (Luxon)",
+		"category": [
+			"All",
+			"Factions",
+			"The Jade Sea",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:8|"
+	},
+	{
+		"name": "Reach Bai Paasu Reach",
+		"category": [
+			"All",
+			"Factions",
+			"The Jade Sea",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:8|"
+	},
+	{
+		"name": "Reach Eredon Terrace",
+		"category": [
+			"All",
+			"Factions",
+			"The Jade Sea",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:8|"
+	},
+	{
+		"name": "Reach Gyala Hatchery",
+		"category": [
+			"All",
+			"Factions",
+			"The Jade Sea",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:8|"
+	},
+	{
+		"name": "Reach Leviathan Pits",
+		"category": [
+			"All",
+			"Factions",
+			"The Jade Sea",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:9|"
+	},
+	{
+		"name": "Reach The Aurios Mines",
+		"category": [
+			"All",
+			"Factions",
+			"The Jade Sea",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:9|"
+	},
+	{
+		"name": "Reach Seafarer's Rest",
+		"category": [
+			"All",
+			"Factions",
+			"The Jade Sea",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:9|"
+	},
+	{
+		"name": "Reach Unwaking Waters (Luxon)",
+		"category": [
+			"All",
+			"Factions",
+			"The Jade Sea",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:9|"
+	},
+	{
+		"name": "Reach Vasburg Armory",
+		"category": [
+			"All",
+			"Factions",
+			"Echovald Forest",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:9|"
+	},
+	{
+		"name": "Reach Amatz Basin",
+		"category": [
+			"All",
+			"Factions",
+			"Echovald Forest",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:9|"
+	},
+	{
+		"name": "Reach Durheim Archives",
+		"category": [
+			"All",
+			"Factions",
+			"Echovald Forest",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:9|"
+	},
+	{
+		"name": "Reach Unwaking Waters (Kurzick)",
+		"category": [
+			"All",
+			"Factions",
+			"Echovald Forest",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:9|"
+	},
+	{
+		"name": "Reach Harvest Temple",
+		"category": [
+			"All",
+			"Factions",
+			"The Jade Sea",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:10|"
+	},
+	{
+		"name": "Reach Raisu Palace",
+		"category": [
+			"All",
+			"Factions",
+			"Kaineng City",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:10|"
+	},
+	{
+		"name": "Reach Imperial Sanctum",
+		"category": [
+			"All",
+			"Factions",
+			"Kaineng City",
+			"Outpost",
+			"Factions Outposts"
+		],
+		"requires": "({isCampaignEnabled(Factions)}) and {canAccessCampaign(Factions)} and |Progressive Factions Story:11|"
+	},
+	{
+		"name": "Reach Chahbek Village",
+		"category": [
+			"All",
+			"Nightfall",
+			"Istan",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)}"
+	},
+	{
+		"name": "Reach Kamadan, Jewel of Istan",
+		"category": [
+			"All",
+			"Nightfall",
+			"Istan",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)}"
+	},
+	{
+		"name": "Reach Sunspear Great Hall",
+		"category": [
+			"All",
+			"Nightfall",
+			"Istan",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)}"
+	},
+	{
+		"name": "Reach The Astralarium",
+		"category": [
+			"All",
+			"Nightfall",
+			"Istan",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)}"
+	},
+	{
+		"name": "Reach Champion's Dawn",
+		"category": [
+			"All",
+			"Nightfall",
+			"Istan",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)}"
+	},
+	{
+		"name": "Reach Jokanur Diggings",
+		"category": [
+			"All",
+			"Nightfall",
+			"Istan",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:1|"
+	},
+	{
+		"name": "Reach Beknur Harbor",
+		"category": [
+			"All",
+			"Nightfall",
+			"Istan",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:2|"
+	},
+	{
+		"name": "Reach Kodlonu Hamlet",
+		"category": [
+			"All",
+			"Nightfall",
+			"Istan",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:2|"
+	},
+	{
+		"name": "Reach Blacktide Den",
+		"category": [
+			"All",
+			"Nightfall",
+			"Istan",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:2|"
+	},
+	{
+		"name": "Reach Consulate Docks",
+		"category": [
+			"All",
+			"Nightfall",
+			"Istan",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:3|"
+	},
+	{
+		"name": "Reach Yohlon Haven",
+		"category": [
+			"All",
+			"Nightfall",
+			"Kourna",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:4|"
+	},
+	{
+		"name": "Reach Sunspear Sanctuary",
+		"category": [
+			"All",
+			"Nightfall",
+			"Kourna",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:4|"
+	},
+	{
+		"name": "Reach Venta Cemetary",
+		"category": [
+			"All",
+			"Nightfall",
+			"Kourna",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:4|"
+	},
+	{
+		"name": "Reach Dajkah Inlet",
+		"category": [
+			"All",
+			"Nightfall",
+			"Kourna",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:4|"
+	},
+	{
+		"name": "Reach Kodonur Crossroads",
+		"category": [
+			"All",
+			"Nightfall",
+			"Kourna",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:5|"
+	},
+	{
+		"name": "Reach Pogahn Passage or Rilohn Refuge",
+		"category": [
+			"All",
+			"Nightfall",
+			"Kourna",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:6|"
+	},
+	{
+		"name": "Reach Camp Hojanu",
+		"category": [
+			"All",
+			"Nightfall",
+			"Kourna",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:7|"
+	},
+	{
+		"name": "Reach Moddok Crevice",
+		"category": [
+			"All",
+			"Nightfall",
+			"Kourna",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:7|"
+	},
+	{
+		"name": "Reach Wehhan Terraces",
+		"category": [
+			"All",
+			"Nightfall",
+			"Vabbi",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:8|"
+	},
+	{
+		"name": "Reach Chantry of Secrets",
+		"category": [
+			"All",
+			"Nightfall",
+			"Vabbi",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:8|"
+	},
+	{
+		"name": "Reach Yahnur Market",
+		"category": [
+			"All",
+			"Nightfall",
+			"Vabbi",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:8|"
+	},
+	{
+		"name": "Reach The Kodash Bazaar",
+		"category": [
+			"All",
+			"Nightfall",
+			"Vabbi",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:8|"
+	},
+	{
+		"name": "Reach Tihark Orchard",
+		"category": [
+			"All",
+			"Nightfall",
+			"Vabbi",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:8|"
+	},
+	{
+		"name": "Reach Grand Court of Sebelkeh",
+		"category": [
+			"All",
+			"Nightfall",
+			"Vabbi",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:8|"
+	},
+	{
+		"name": "Reach Dasha Vestibule or Dzagonur Bastion",
+		"category": [
+			"All",
+			"Nightfall",
+			"Vabbi",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:9|"
+	},
+	{
+		"name": "Reach Mihanu Township",
+		"category": [
+			"All",
+			"Nightfall",
+			"Vabbi",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:10|"
+	},
+	{
+		"name": "Reach Honur Hill",
+		"category": [
+			"All",
+			"Nightfall",
+			"Vabbi",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:10|"
+	},
+	{
+		"name": "Reach Jennur's Horde or Nundu Bay",
+		"category": [
+			"All",
+			"Nightfall",
+			"Vabbi",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:10|"
+	},
+	{
+		"name": "Reach Gate of Desolation",
+		"category": [
+			"All",
+			"Nightfall",
+			"The Desolation",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:12|"
+	},
+	{
+		"name": "Reach Remains of Sahlahja",
+		"category": [
+			"All",
+			"Nightfall",
+			"The Desolation",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:13|"
+	},
+	{
+		"name": "Reach Bone Palace",
+		"category": [
+			"All",
+			"Nightfall",
+			"The Desolation",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:13|"
+	},
+	{
+		"name": "Reach Basalt Grotto",
+		"category": [
+			"All",
+			"Nightfall",
+			"The Desolation",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:13|"
+	},
+	{
+		"name": "Reach Ruins of Morah",
+		"category": [
+			"All",
+			"Nightfall",
+			"The Desolation",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:13|"
+	},
+	{
+		"name": "Reach The Mouth of Torment",
+		"category": [
+			"All",
+			"Nightfall",
+			"The Desolation",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:14|"
+	},
+	{
+		"name": "Reach Lair of the Forgotten",
+		"category": [
+			"All",
+			"Nightfall",
+			"The Desolation",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:14|"
+	},
+	{
+		"name": "Reach Gate of Torment",
+		"category": [
+			"All",
+			"Nightfall",
+			"Realm of Torment",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:14|"
+	},
+	{
+		"name": "Reach The Shadow Nexus",
+		"category": [
+			"All",
+			"Nightfall",
+			"Realm of Torment",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:14|"
+	},
+	{
+		"name": "Reach Gate of Pain",
+		"category": [
+			"All",
+			"Nightfall",
+			"Realm of Torment",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:14|"
+	},
+	{
+		"name": "Reach Gate of Fear",
+		"category": [
+			"All",
+			"Nightfall",
+			"Realm of Torment",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:15|"
+	},
+	{
+		"name": "Reach Gate of the Nightfallen Lands",
+		"category": [
+			"All",
+			"Nightfall",
+			"Realm of Torment",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:15|"
+	},
+	{
+		"name": "Reach Gate of Secrets",
+		"category": [
+			"All",
+			"Nightfall",
+			"Realm of Torment",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:15|"
+	},
+	{
+		"name": "Reach Gate of Madness",
+		"category": [
+			"All",
+			"Nightfall",
+			"Realm of Torment",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:15|"
+	},
+	{
+		"name": "Reach Abaddon's Gate",
+		"category": [
+			"All",
+			"Nightfall",
+			"Realm of Torment",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:16|"
+	},
+	{
+		"name": "Reach Gate of Anguish",
+		"category": [
+			"All",
+			"Nightfall",
+			"Realm of Torment",
+			"Outpost",
+			"Nightfall Outposts"
+		],
+		"requires": "({isCampaignEnabled(Nightfall)}) and {canAccessCampaign(Nightfall)} and |Progressive Nightfall Story:16| and |Nightfall Done:1|"
+	},
+	{
+		"name": "Reach Boreal Station",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Outpost",
+			"Norn",
+			"Eye of the North Outposts"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessEotN()}"
+	},
+	{
+		"name": "Reach Eye of the North",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Outpost",
+			"Norn",
+			"Eye of the North Outposts"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessEotN()}"
+	},
+	{
+		"name": "Reach Gunnar's Hold",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Outpost",
+			"Norn",
+			"Eye of the North Outposts"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessEotN()}"
+	},
+	{
+		"name": "Reach Olafstead",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Outpost",
+			"Norn",
+			"Eye of the North Outposts"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessEotN()}"
+	},
+	{
+		"name": "Reach Sifhalla",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Outpost",
+			"Norn",
+			"Eye of the North Outposts"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessEotN()}"
+	},
+	{
+		"name": "Reach Longeye's Ledge",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Outpost",
+			"Vanguard",
+			"Eye of the North Outposts"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessEotN()} and |Progressive Eye of the North Story: 3|"
+	},
+	{
+		"name": "Reach Doomlore Shrine",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Outpost",
+			"Vanguard",
+			"Eye of the North Outposts"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessEotN()} and |Progressive Eye of the North Story: 3|"
+	},
+	{
+		"name": "Reach Umbral Grotto",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Outpost",
+			"Asura",
+			"Eye of the North Outposts"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessEotN()} and |Progressive Eye of the North Story: 3|"
+	},
+	{
+		"name": "Reach Vlox's Falls",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Outpost",
+			"Asura",
+			"Eye of the North Outposts"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessEotN()} and |Progressive Eye of the North Story: 3|"
+	},
+	{
+		"name": "Reach Rata Sum",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Outpost",
+			"Asura",
+			"Eye of the North Outposts"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessEotN()} and |Progressive Eye of the North Story: 4|"
+	},
+	{
+		"name": "Reach Tarnished Haven",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Outpost",
+			"Asura",
+			"Eye of the North Outposts"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessEotN()} and |Progressive Eye of the North Story: 5|"
+	},
+	{
+		"name": "Reach Gadd's Encampment",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Outpost",
+			"Asura",
+			"Eye of the North Outposts"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessEotN()} and |Progressive Eye of the North Story: 5|"
+	},
+	{
+		"name": "Reach Central Transfer Chamber",
+		"category": [
+			"All",
+			"Eye of the North",
+			"Outpost",
+			"Far Shiverpeaks",
+			"Eye of the North Outposts"
+		],
+		"requires": "{isCampaignEnabled(Eye_of_the_North)} and {canAccessEotN()} and |Progressive Eye of the North Story: 8|"
+	}
+]

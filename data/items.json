@@ -1,0 +1,243 @@
+[
+	{
+		"name": "Progressive Prophecies Story",
+		"category": [
+			"Progression",
+			"Prophecies"
+		],
+		"count": 24,
+		"progression": true
+	},
+	{
+		"name": "Progressive Factions Story",
+		"category": [
+			"Progression",
+			"Factions"
+		],
+		"count": 11,
+		"progression": true
+	},
+	{
+		"name": "Progressive Nightfall Story",
+		"category": [
+			"Progression",
+			"Nightfall"
+		],
+		"count": 16,
+		"progression": true
+	},
+	{
+		"name": "Travel Pass - Prophecies",
+		"category": [
+			"Progression",
+			"Prophecies",
+			"Travel Pass"
+		],
+		"count": 1,
+		"progression": true
+	},
+	{
+		"name": "Travel Pass - Factions",
+		"category": [
+			"Progression",
+			"Factions",
+			"Travel Pass"
+		],
+		"count": 1,
+		"progression": true
+	},
+	{
+		"name": "Travel Pass - Nightfall",
+		"category": [
+			"Progression",
+			"Nightfall",
+			"Travel Pass"
+		],
+		"count": 1,
+		"progression": true
+	},
+	{
+		"name": "Travel Pass - Eye of the North",
+		"category": [
+			"Progression",
+			"Eye of the North",
+			"Travel Pass"
+		],
+		"count": 1,
+		"progression": true
+	},
+	{
+		"name": "Progressive Eye of the North Story",
+		"category": [
+			"Progression",
+			"Eye of the North"
+		],
+		"count": 11,
+		"progression": true
+	},
+	{
+		"name": "Profession - Mesmer",
+		"category": [
+			"Professions",
+			"Prophecies Profession",
+			"Factions Profession",
+			"Nightfall Profession"
+		],
+		"count": 0,
+		"progression": true
+	},
+	{
+		"name": "Profession - Warrior",
+		"category": [
+			"Professions",
+			"Prophecies Profession",
+			"Factions Profession",
+			"Nightfall Profession"
+		],
+		"count": 0,
+		"progression": true
+	},
+	{
+		"name": "Profession - Monk",
+		"category": [
+			"Professions",
+			"Prophecies Profession",
+			"Factions Profession",
+			"Nightfall Profession"
+		],
+		"count": 0,
+		"progression": true
+	},
+	{
+		"name": "Profession - Ranger",
+		"category": [
+			"Professions",
+			"Prophecies Profession",
+			"Factions Profession",
+			"Nightfall Profession"
+		],
+		"count": 0,
+		"progression": true
+	},
+	{
+		"name": "Profession - Elementalist",
+		"category": [
+			"Professions",
+			"Prophecies Profession",
+			"Factions Profession",
+			"Nightfall Profession"
+		],
+		"count": 0,
+		"progression": true
+	},
+	{
+		"name": "Profession - Necromancer",
+		"category": [
+			"Professions",
+			"Prophecies Profession",
+			"Factions Profession",
+			"Nightfall Profession"
+		],
+		"count": 0,
+		"progression": true
+	},
+	{
+		"name": "Profession - Assassin",
+		"category": [
+			"Professions",
+			"Factions Profession",
+			"Factions"
+		],
+		"count": 0,
+		"progression": true
+	},
+	{
+		"name": "Profession - Ritualist",
+		"category": [
+			"Professions",
+			"Factions Profession",
+			"Factions"
+		],
+		"count": 0,
+		"progression": true
+	},
+	{
+		"name": "Profession - Dervish",
+		"category": [
+			"Professions",
+			"Nightfall Profession",
+			"Nightfall"
+		],
+		"count": 0,
+		"progression": true
+	},
+	{
+		"name": "Profession - Paragon",
+		"category": [
+			"Professions",
+			"Nightfall Profession",
+			"Nightfall"
+		],
+		"count": 0,
+		"progression": true
+	},
+	{
+		"name": "Prophecies Done",
+		"category": [
+			"Prophecies"
+		],
+		"count": 1,
+		"progression": true
+	},
+	{
+		"name": "Factions Done",
+		"category": [
+			"Factions"
+		],
+		"count": 1,
+		"progression": true
+	},
+	{
+		"name": "Nightfall Done",
+		"category": [
+			"Nightfall"
+		],
+		"count": 1,
+		"progression": true
+	},
+	{
+		"name": "Eye of the North Done",
+		"category": [
+			"Eye of the North"
+		],
+		"count": 1,
+		"progression": true
+	},
+	{
+		"name": "Prophecies - Start",
+		"category": [
+			"Start",
+			"Prophecies"
+		],
+		"count": 0,
+		"progression": true
+	},
+	{
+		"name": "Factions - Start",
+		"category": [
+			"Start",
+			"Factions"
+		],
+		"count": 0,
+		"progression": true
+	},
+	{
+		"name": "Nightfall - Start",
+		"category": [
+			"Start",
+			"Nightfall"
+		],
+		"count": 0,
+		"progression": true
+	}
+]

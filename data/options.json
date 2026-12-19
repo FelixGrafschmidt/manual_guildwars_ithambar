@@ -1,0 +1,154 @@
+{
+    "$schema": "https://raw.githubusercontent.com/ManualForArchipelago/Manual/main/schemas/Manual.options.schema.json",
+    "_comment": "Add a _ before an option name to comment it out and it wont be added to the apworld",
+    "core": {
+        "goal": {
+            "_comment": [
+                "Using 'goal' as the name of an option let you override some of the generated goal parameters"
+            ],
+            "display_name": "The End Objective",
+            "description": "How to End your Randomized playthrough.",
+            "aliases": {
+                "easiest": 0
+            },
+            "hidden": false
+        },
+        "death_link": {
+            "default": false
+        },
+        "filler_traps": {
+            "_comment": "Using values here let you set a 'recommended' filler_trap percentage or even a default percentage",
+            "values": {
+                "recommended": 20
+            }
+        }
+    },
+    "user": {
+        "Prophecies": {
+            "type": "Toggle",
+            "description": "Locations from the Prophecies campaign will be included.",
+            "display_name": "Include Prophecies",
+            "default": true,
+            "group": "Prophecies"
+        },
+        "Factions": {
+            "type": "Toggle",
+            "description": "Locations from the Factions campaign will be included.",
+            "display_name": "Include Factions",
+            "default": true,
+            "group": "Factions"
+        },
+        "Nightfall": {
+            "type": "Toggle",
+            "description": "Locations from the Nightfall campaign will be included.",
+            "display_name": "Include Nightfall",
+            "default": true,
+            "group": "Nightfall"
+        },
+        "Eye of the North": {
+            "type": "Toggle",
+            "description": "Locations from the Eye of the North campaign will be included.",
+            "display_name": "Include Eye of the North",
+            "default": true,
+            "group": "Eye of the North"
+        },
+        
+        "Require Travel Passes": {
+            "type": "Toggle",
+            "display_name": "Require Travel Passes",
+            "description": "Travelling to a different campaign will require finding the campaign's respective 'Travel Pass' item first. \n Otherwise, the other campaigns are in logic as soon as you obtain enough Chapter Progressions \n (enough to reach Lion's Arch, Kaineng City or Consulate Docks), or reach level 10 for EOTN.",
+            "default": false
+        },
+        "Prophecies Start": {
+            "type": "Toggle",
+            "description": "Include Prophecies as an option for the starting campaign. If multiple are chosen, the starting campaign will be randomized.",
+            "display_name": "Start in Prophecies",
+            "default": true,
+            "group": "Prophecies"
+        },
+        "Factions Start": {
+            "type": "Toggle",
+            "description": "Include Factions as an option for the starting campaign. If multiple are chosen, the starting campaign will be randomized.",
+            "display_name": "Start in Factions",
+            "default": true,
+            "group": "Factions"
+        },
+        "Nightfall Start": {
+            "type": "Toggle",
+            "description": "Include Nightfall as an option for the starting campaign. If multiple are chosen, the starting campaign will be randomized.",
+            "display_name": "Start in Nightfall",
+            "default": true,
+            "group": "Nightfall"
+        },
+        "Prophecies Goal": {
+            "type": "Toggle",
+            "description": "Require the Prophecies campaign to be completed as part of the goal. If multiple goals are chosen, they will all be required.",
+            "display_name": "Require Prophecies Completion",
+            "default": true,
+            "group": "Prophecies"
+        },
+        "Factions Goal": {
+            "type": "Toggle",
+            "description": "Require the Factions campaign to be completed as part of the goal. If multiple goals are chosen, they will all be required.",
+            "display_name": "Require Factions Completion",
+            "default": true,
+            "group": "Factions"
+        },
+        "Nightfall Goal": {
+            "type": "Toggle",
+            "description": "Require the Nightfall campaign to be completed as part of the goal. If multiple goals are chosen, they will all be required.",
+            "display_name": "Require Nightfall Completion",
+            "default": true,
+            "group": "Nightfall"
+        },
+        "Eye of the North Goal": {
+            "type": "Toggle",
+            "description": "Require the Eye of the North campaign to be completed as part of the goal. If multiple goals are chosen, they will all be required.",
+            "display_name": "Require Eye of the North Completion",
+            "default": true,
+            "group": "Eye of the North"
+        },
+        "Thirsty River Bonus": {
+            "type": "Toggle",
+            "description": "Thirsy River (Prophecies) has a complicated Bonus objective to do solo. Uncheck this if you want to exclude it from locations.",
+            "display_name": "Thirsty River's Bonus as a check",
+            "default": true,
+            "group": "Prophecies"
+        },
+        "Prophecies Pre-Searing Outposts": {
+            "type": "Toggle",
+            "description": "Include visiting the outposts in Pre-Searing for the first time as locations (adds 4 locations)",
+            "display_name": "Include Prophecies Pre-Searing Outposts",
+            "default": true,
+            "group": "Prophecies"
+        },
+        "Prophecies Outposts": {
+            "type": "Toggle",
+            "description": "Include visiting the outposts in Prophecies for the first time as locations (adds 46 locations)",
+            "display_name": "Include Prophecies Outposts",
+            "default": true,
+            "group": "Prophecies"
+        },
+        "Factions Outposts": {
+            "type": "Toggle",
+            "description": "Include visiting the outposts in Factions for the first time as locations (adds 50 locations)",
+            "display_name": "Include Factions Outposts",
+            "default": true,
+            "group": "Factions"
+        },
+        "Nightfall Outposts": {
+            "type": "Toggle",
+            "description": "Include visiting the outposts in Nightfall for the first time as locations (adds 44 locations)",
+            "display_name": "Include Nightfall Outposts",
+            "default": true,
+            "group": "Nightfall"
+        },
+        "Eye of the North Outposts": {
+            "type": "Toggle",
+            "description": "Include visiting the outposts in Eye of the North for the first time as locations (adds 13 locations)",
+            "display_name": "Include Eye of the North Outposts",
+            "default": true,
+            "group": "Eye of the North"
+        }
+    }
+}
